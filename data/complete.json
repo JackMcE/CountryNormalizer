@@ -251,7 +251,7 @@
     "lang_defacto": false,
     "tld": ".ax",
     "flag_emoji": "🇦🇽",
-    "calling_code": ["385"],
+    "calling_code": ["358"],
     "continent": "Europe"
   },
   {
@@ -459,7 +459,7 @@
     "continent": "North America"
   },
   {
-    "common_reference": "Brunei Darussalam",
+    "common_reference": "Brunei",
     "english_clean": "Brunei Darussalam",
     "formal_order": "Brunei Darussalam",
     "alpha_2": "BN",
@@ -587,7 +587,7 @@
     "demonym_male": "Motswana",
     "demonym_female": "Motswana",
     "gendered_demonym": false,
-    "official_languages": ["en"],
+    "official_languages": ["tn", "en"],
     "lang_defacto": false,
     "tld": ".bw",
     "flag_emoji": "🇧🇼",
@@ -663,7 +663,7 @@
     "continent": "Oceania"
   },
   {
-    "common_reference": "Democratic Republic of the Congo",
+    "common_reference": "DR Congo",
     "english_clean": "Congo, Democratic Republic of the",
     "formal_order": "Democratic Republic of the Congo",
     "alpha_2": "CD",
@@ -873,8 +873,8 @@
     "alpha_2": "CV",
     "alpha_3": "CPV",
     "num_code": 132,
-    "demonym_male": "Cape Verdian",
-    "demonym_female": "Cape Verdian",
+    "demonym_male": "Cape Verdean",
+    "demonym_female": "Cape Verdean",
     "gendered_demonym": false,
     "official_languages": ["pt"],
     "lang_defacto": false,
@@ -975,8 +975,8 @@
     "alpha_2": "DJ",
     "alpha_3": "DJI",
     "num_code": 262,
-    "demonym_male": "Djibouti",
-    "demonym_female": "Djibouti",
+    "demonym_male": "Djiboutian",
+    "demonym_female": "Djiboutian",
     "gendered_demonym": false,
     "official_languages": ["ar", "fr"],
     "lang_defacto": false,
@@ -1118,7 +1118,7 @@
     "lang_defacto": true,
     "tld": ".eh",
     "flag_emoji": "🇪🇭",
-    "calling_code": [],
+    "calling_code": ["212"],
     "continent": "Africa"
   },
   {
@@ -1131,8 +1131,8 @@
     "demonym_male": "Eritrean",
     "demonym_female": "Eritrean",
     "gendered_demonym": false,
-    "official_languages": ["ti"],
-    "lang_defacto": false,
+    "official_languages": ["ti", "aa", "ar"],
+    "lang_defacto": true,
     "tld": ".er",
     "flag_emoji": "🇪🇷",
     "calling_code": ["291"],
@@ -1292,7 +1292,7 @@
     "continent": "Africa"
   },
   {
-    "common_reference": "Uninted Kingdom",
+    "common_reference": "United Kingdom",
     "english_clean": "United Kingdom of Great Britain and Northern Ireland",
     "formal_order": "United Kingdom of Great Britain and Northern Ireland",
     "alpha_2": "GB",
@@ -1604,10 +1604,10 @@
     "alpha_2": "HK",
     "alpha_3": "HKG",
     "num_code": 344,
-    "demonym_male": "Honkonger",
+    "demonym_male": "Hongkonger",
     "demonym_female": "Hongkonger",
-    "gendered_demonym": true,
-    "official_languages": ["en"],
+    "gendered_demonym": false,
+    "official_languages": ["en", "zh"],
     "lang_defacto": false,
     "tld": ".hk",
     "flag_emoji": "🇭🇰",
@@ -1821,7 +1821,7 @@
   {
     "common_reference": "Iran",
     "english_clean": "Iran, Islamic Republic of",
-    "formal_order": "Iran, Islamic Republic of",
+    "formal_order": "Islamic Republic of Iran",
     "alpha_2": "IR",
     "alpha_3": "IRN",
     "num_code": 364,
@@ -1961,8 +1961,8 @@
     "alpha_2": "KG",
     "alpha_3": "KGZ",
     "num_code": 417,
-    "demonym_male": "Kirghiz",
-    "demonym_female": "Kirghiz",
+    "demonym_male": "Kyrgyz",
+    "demonym_female": "Kyrgyz",
     "gendered_demonym": false,
     "official_languages": ["ky", "ru"],
     "lang_defacto": false,
@@ -2508,7 +2508,7 @@
     "demonym_male": "Macanese",
     "demonym_female": "Macanese",
     "gendered_demonym": false,
-    "official_languages": ["pt"],
+    "official_languages": ["pt", "zh"],
     "lang_defacto": false,
     "tld": ".mo",
     "flag_emoji": "🇲🇴",
@@ -2624,8 +2624,8 @@
     "alpha_2": "MV",
     "alpha_3": "MDV",
     "num_code": 462,
-    "demonym_male": "Maldivan",
-    "demonym_female": "Maldivan",
+    "demonym_male": "Maldivian",
+    "demonym_female": "Maldivian",
     "gendered_demonym": false,
     "official_languages": ["dv"],
     "lang_defacto": false,
@@ -2857,13 +2857,13 @@
   },
   {
     "common_reference": "Nauru",
-    "english_clean": "Nauru",
-    "formal_order": "Nauru",
+    "english_clean": "Naoero",
+    "formal_order": "Republic of Naoero",
     "alpha_2": "NR",
     "alpha_3": "NRU",
     "num_code": 520,
-    "demonym_male": "Nauruan",
-    "demonym_female": "Nauruan",
+    "demonym_male": "dei-Naoero",
+    "demonym_female": "dei-Naoero",
     "gendered_demonym": false,
     "official_languages": ["en", "na"],
     "lang_defacto": false,
@@ -2899,7 +2899,7 @@
     "demonym_male": "New Zealander",
     "demonym_female": "New Zealander",
     "gendered_demonym": false,
-    "official_languages": ["mi"],
+    "official_languages": ["mi", "en"],
     "lang_defacto": false,
     "tld": ".nz",
     "flag_emoji": "🇳🇿",
@@ -3073,7 +3073,7 @@
     "lang_defacto": false,
     "tld": ".pn",
     "flag_emoji": "🇵🇳",
-    "calling_code": ["870"],
+    "calling_code": ["64"],
     "continent": "Oceania"
   },
   {
@@ -3230,7 +3230,7 @@
     "continent": "Europe"
   },
   {
-    "common_reference": "Russian Federation",
+    "common_reference": "Russia",
     "english_clean": "Russian Federation",
     "formal_order": "Russian Federation",
     "alpha_2": "RU",
@@ -3414,7 +3414,7 @@
     "tld": ".sj",
     "flag_emoji": "🇸🇯",
     "calling_code": ["47"],
-    "continent": "Antarctica"
+    "continent": "Europe"
   },
   {
     "common_reference": "Slovakia",
@@ -3587,7 +3587,7 @@
     "continent": "North America"
   },
   {
-    "common_reference": "Syrian Arab Republic",
+    "common_reference": "Syria",
     "english_clean": "Syrian Arab Republic",
     "formal_order": "Syrian Arab Republic",
     "alpha_2": "SY",
@@ -3712,8 +3712,8 @@
     "alpha_2": "TJ",
     "alpha_3": "TJK",
     "num_code": 762,
-    "demonym_male": "Tadzhik",
-    "demonym_female": "Tadzhik",
+    "demonym_male": "Tajik",
+    "demonym_female": "Tajik",
     "gendered_demonym": false,
     "official_languages": ["tg"],
     "lang_defacto": false,
@@ -4059,7 +4059,7 @@
     "lang_defacto": false,
     "tld": ".vg",
     "flag_emoji": "🇻🇬",
-    "calling_code": ["284"],
+    "calling_code": ["1-284"],
     "continent": "North America"
   },
   {
@@ -4080,7 +4080,7 @@
     "continent": "North America"
   },
   {
-    "common_reference": "Viet Nam",
+    "common_reference": "Vietnam",
     "english_clean": "Viet Nam",
     "formal_order": "Viet Nam",
     "alpha_2": "VN",
@@ -4201,8 +4201,7 @@
       "tn",
       "ve",
       "xh",
-      "zu",
-      "nd"
+      "zu"
     ],
     "lang_defacto": false,
     "tld": ".za",

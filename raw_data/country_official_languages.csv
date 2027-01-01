@@ -21,7 +21,7 @@ Benin,BJ,fr,FALSE
 Bhutan,BT,dz,FALSE
 Bolivia,BO,es;ay;gn;qu,FALSE
 Bosnia and Herzegovina,BA,bs;hr;sr,TRUE
-Botswana,BW,en,FALSE
+Botswana,BW,tn;en,FALSE
 Brazil,BR,pt,FALSE
 Brunei,BN,ms,FALSE
 Bulgaria,BG,bg,FALSE
@@ -55,7 +55,7 @@ Ecuador,EC,es,FALSE
 Egypt,EG,ar,FALSE
 El Salvador,SV,es,FALSE
 Equatorial Guinea,GQ,fr;pt;es,FALSE
-Eritrea,ER,ti,FALSE
+Eritrea,ER,ti;aa;ar,TRUE
 Estonia,EE,et,FALSE
 Eswatini,SZ,en;ss,FALSE
 Ethiopia,ET,aa;am;om;so;ti,FALSE

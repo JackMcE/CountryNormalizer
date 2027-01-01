@@ -30,7 +30,7 @@ BI,BDI,Burundi,Burundian,Burundian
 KH,KHM,Cambodia,Cambodian,Cambodian
 CM,CMR,Cameroon,Cameroonian,Cameroonian
 CA,CAN,Canada,Canadian,Canadian
-CV,CPV,Cape Verde,Cape Verdian,Cape Verdian
+CV,CPV,Cape Verde,Cape Verdean,Cape Verdean
 CF,CAF,Central African Republic,Central African,Central African
 TD,TCD,Chad,Chadian,Chadian
 CL,CHL,Chile,Chilean,Chilean
@@ -43,7 +43,7 @@ CU,CUB,Cuba,Cuban,Cuban
 CY,CYP,Cyprus,Cypriot,Cypriot
 CZ,CZE,Czechia,Czech,Czech
 DK,DNK,Denmark,Danish,Danish
-DJ,DJI,Djibouti,Djibouti,Djibouti
+DJ,DJI,Djibouti,Djiboutian,Djiboutian
 DM,DMA,Dominica,Dominican,Dominican
 DO,DOM,Dominican Republic,Dominican,Dominican
 CD,COD,DR Congo,Congolese,Congolese
@@ -89,7 +89,7 @@ KE,KEN,Kenya,Kenyan,Kenyan
 KI,KIR,Kiribati,I-Kiribati,I-Kiribati
 XK,UNK,Kosovo,Kosovar,Kosovar
 KW,KWT,Kuwait,Kuwaiti,Kuwaiti
-KG,KGZ,Kyrgyzstan,Kirghiz,Kirghiz
+KG,KGZ,Kyrgyzstan,Kyrgyz,Kyrgyz
 LA,LAO,Laos,Laotian,Laotian
 LV,LVA,Latvia,Latvian,Latvian
 LB,LBN,Lebanon,Lebanese,Lebanese
@@ -102,7 +102,7 @@ LU,LUX,Luxembourg,Luxembourger,Luxembourger
 MG,MDG,Madagascar,Malagasy,Malagasy
 MW,MWI,Malawi,Malawian,Malawian
 MY,MYS,Malaysia,Malaysian,Malaysian
-MV,MDV,Maldives,Maldivan,Maldivan
+MV,MDV,Maldives,Maldivian,Maldivian
 ML,MLI,Mali,Malian,Malian
 MT,MLT,Malta,Maltese,Maltese
 MH,MHL,Marshall Islands,Marshallese,Marshallese
@@ -118,7 +118,7 @@ MA,MAR,Morocco,Moroccan,Moroccan
 MZ,MOZ,Mozambique,Mozambican,Mozambican
 MM,MMR,Myanmar,Burmese,Burmese
 NA,NAM,Namibia,Namibian,Namibian
-NR,NRU,Nauru,Nauruan,Nauruan
+NR,NRU,Nauru,dei-Naoero,dei-Naoero
 NP,NPL,Nepal,Nepalese,Nepalese
 NL,NLD,Netherlands,Dutch,Dutch
 NZ,NZL,New Zealand,New Zealander,New Zealander
@@ -169,7 +169,7 @@ SR,SUR,Suriname,Surinamer,Surinamer
 SE,SWE,Sweden,Swedish,Swedish
 CH,CHE,Switzerland,Swiss,Swiss
 SY,SYR,Syria,Syrian,Syrian
-TJ,TJK,Tajikistan,Tadzhik,Tadzhik
+TJ,TJK,Tajikistan,Tajik,Tajik
 TZ,TZA,Tanzania,Tanzanian,Tanzanian
 TH,THA,Thailand,Thai,Thai
 TL,TLS,Timor-Leste,East Timorese,East Timorese
@@ -219,7 +219,7 @@ GP,GLP,Guadeloupe,Guadeloupean,Guadeloupean
 GU,GUM,Guam,Guamanian,Guamanian
 GG,GGY,Guernsey,Guernseyman,Guernseywoman
 HM,HMD,Heard Island and McDonald Islands,Heard Islander,Heard Islander
-HK,HKG,Hong Kong,Honkonger,Hongkonger
+HK,HKG,Hong Kong,Hongkonger,Hongkonger
 IM,IMN,Isle of Man,Manxman,Manxwoman
 JE,JEY,Jersey,Jerseyman,Jerseywoman
 MO,MAC,Macao,Macanese,Macanese

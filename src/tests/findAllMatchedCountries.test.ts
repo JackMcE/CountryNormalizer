@@ -44,10 +44,10 @@ describe("findAllMatchedCountries() number based inputs", () => {
 });
 
 describe("String based input tests for findAllMatchedCountries()", () => {
-  test("Antarctica search gives 5 items", () => {
+  test("Antarctica search gives 4 items", () => {
     const lookup = findAllMatchedCountries("Antarctica");
 
-    expect(lookup.length).toBe(5);
+    expect(lookup.length).toBe(4);
 
     const pickedAlpha2s = map(lookup, "alpha_3");
 
@@ -55,7 +55,6 @@ describe("String based input tests for findAllMatchedCountries()", () => {
     expect(pickedAlpha2s.includes("BVT")).toBe(true);
     expect(pickedAlpha2s.includes("HMD")).toBe(true);
     expect(pickedAlpha2s.includes("SGS")).toBe(true);
-    expect(pickedAlpha2s.includes("SJM")).toBe(true);
   });
 
   test("UAE gives back United Arab Emirates", () => {
@@ -135,7 +134,7 @@ describe("String based input tests for findAllMatchedCountries()", () => {
   test("Search for en language key gives many countries back", () => {
     const lookup = findAllMatchedCountries("en");
 
-    expect(lookup.length).toBe(90);
+    expect(lookup.length).toBe(91);
   });
 
   test("TLD .za returns South Africa", () => {

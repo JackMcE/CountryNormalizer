@@ -68,9 +68,9 @@ The returned country structure will match the `AllCountryFields` type and look l
       num_code: 840,
       demonym_male: "American",
       demonym_female: "American",
-      gendered_demonym: true,
+      gendered_demonym: false,
       official_languages: ["en"],
-      lang_defacto: false,
+      lang_defacto: true,
       tld: ".us",
       flag_emoji: "🇺🇸",
       calling_code: ["1"],
@@ -101,9 +101,9 @@ A common example of this is calling codes. Most of North America uses the `+1` c
         "num_code": 840,
         "demonym_male": "American",
         "demonym_female": "American",
-        "gendered_demonym": true,
+        "gendered_demonym": false,
         "official_languages": ["en"],
-        "lang_defacto": false,
+        "lang_defacto": true,
         "tld": ".us",
         "flag_emoji": "🇺🇸",
         "calling_code": [
@@ -120,9 +120,9 @@ A common example of this is calling codes. Most of North America uses the `+1` c
         "num_code": 581,
         "demonym_male": "United States Minor Outlying Islander",
         "demonym_female": "United States Minor Outlying Islander",
-        "gendered_demonym": true,
+        "gendered_demonym": false,
         "official_languages": ["en"],
-        "lang_defacto": false,
+        "lang_defacto": true,
         "tld": ".um",
         "flag_emoji": "🇺🇲",
         "calling_code": [
@@ -139,7 +139,7 @@ A common example of this is calling codes. Most of North America uses the `+1` c
         "num_code": 124,
         "demonym_male": "Canadian",
         "demonym_female": "Canadian",
-        "gendered_demonym": true,
+        "gendered_demonym": false,
         "official_languages": ["en", "fr"],
         "lang_defacto": false,
         "tld": ".ca",
@@ -168,9 +168,9 @@ This function still supports singular lookup. Entering something like `findAllMa
         "num_code": 826,
         "demonym_male": "British",
         "demonym_female": "British",
-        "gendered_demonym": true,
+        "gendered_demonym": false,
         "official_languages": ["en"],
-        "lang_defacto": false,
+        "lang_defacto": true,
         "tld": ".gb",
         "flag_emoji": "🇬🇧",
         "calling_code": [
@@ -247,15 +247,6 @@ This function returns a trimmed down set of country data for each country on the
             "num_code": 239,
             "tld": ".gs",
             "flag_emoji": "🇬🇸"
-        },
-        {
-            "english_clean": "Svalbard and Jan Mayen",
-            "formal_order": "Svalbard and Jan Mayen",
-            "alpha_2": "SJ",
-            "alpha_3": "SJM",
-            "num_code": 744,
-            "tld": ".sj",
-            "flag_emoji": "🇸🇯"
         }
     ]
 ```
@@ -315,6 +306,12 @@ This data is compiled from a wide array of sources. To give transparency to this
 **Montenegro (`ME`):** Montenegrin is not part of the ISO 639 standard — it emerged as a distinct designation following political changes in the region and is not universally recognized as a separate language by the international standards body. Serbian (`sr`) is used as a pragmatic substitute, as it is the closest ISO 639 code for the language most widely spoken in Montenegro.
 
 **Antarctica (`AQ`):** Antarctica is not a sovereign country and has no official language. It is governed under the Antarctic Treaty System, with many nations maintaining research bases there. English is set as the language (`lang_defacto: true`) because it functions as the primary working language of the international scientific community present on the continent, and most treaty nations speak English officially or as a common second language.
+
+**Malawi (`MW`):** English is the only official language, so it is the only one listed. Chichewa (`ny`) is far more widely spoken and is the de facto national language, but it has not been an official language since 1968.
+
+**Peru (`PE`):** Spanish is the only language that is official nationwide, so it is the only one listed. Quechua (`qu`), Aymara (`ay`), and other Indigenous languages are co-official, but only in the areas where they predominate.
+
+**Eritrea (`ER`):** Eritrea has no official language, so `lang_defacto` is `true`. It recognizes nine national languages, and the three with a two-letter code are listed: Tigrinya (`ti`), Afar (`aa`), and Arabic (`ar`).
 
 ## To-Do List:
 
