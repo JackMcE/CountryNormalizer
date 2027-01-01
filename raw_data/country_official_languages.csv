@@ -75,7 +75,7 @@ Guinea-Bissau,GW,pt,FALSE
 Guyana,GY,en,FALSE
 Haiti,HT,fr;ht,FALSE
 Honduras,HN,es,FALSE
-Hong Kong,HK,en,FALSE
+Hong Kong,HK,en;zh,FALSE
 Hungary,HU,hu,FALSE
 Iceland,IS,is,FALSE
 India,IN,hi;en,FALSE
@@ -104,7 +104,7 @@ Libya,LY,ar,FALSE
 Liechtenstein,LI,de,FALSE
 Lithuania,LT,lt,FALSE
 Luxembourg,LU,fr;de;lb,FALSE
-Macau,MO,pt,FALSE
+Macau,MO,pt;zh,FALSE
 Madagascar,MG,fr;mg,FALSE
 Malawi,MW,en,FALSE
 Malaysia,MY,ms,FALSE
@@ -119,7 +119,7 @@ Micronesia,FM,en,FALSE
 Moldova,MD,ro,FALSE
 Monaco,MC,fr,FALSE
 Mongolia,MN,mn,FALSE
-Montenegro,ME,,FALSE
+Montenegro,ME,sr,TRUE
 Morocco,MA,ar,FALSE
 Mozambique,MZ,pt,FALSE
 Myanmar,MM,my,FALSE
@@ -127,7 +127,7 @@ Namibia,NA,en,FALSE
 Nauru,NR,en;na,FALSE
 Nepal,NP,ne,FALSE
 Netherlands,NL,nl,FALSE
-New Zealand,NZ,mi,FALSE
+New Zealand,NZ,mi;en,FALSE
 Nicaragua,NI,es,FALSE
 Niger,NE,ha,FALSE
 Nigeria,NG,en,FALSE
@@ -168,7 +168,7 @@ Slovakia,SK,sk,FALSE
 Slovenia,SI,sl,FALSE
 Solomon Islands,SB,en,FALSE
 Somalia,SO,so;ar,FALSE
-South Africa,ZA,af;en;nr;st;ss;ts;tn;ve;xh;zu;nd,FALSE
+South Africa,ZA,af;en;nr;st;ss;ts;tn;ve;xh;zu,FALSE
 South Korea,KR,ko,FALSE
 South Sudan,SS,en,FALSE
 Spain,ES,es,FALSE

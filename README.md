@@ -303,12 +303,14 @@ This data is compiled from a wide array of sources. To give transparency to this
 - - https://en.wikipedia.org/wiki/List_of_telephone_country_codes
 - - https://www.countrycode.org/
 - continent: ChatGPT deep research compiled list asking to align all ISO Alpha 3 country codes to their continent.
-- official_languages: ISO 639 language codes for each country's officially recognized languages. Data sourced primarily from:
+- official_languages: Two-letter ISO 639-1 language codes for each country's officially recognized languages. Data sourced primarily from:
   - https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes
   - https://en.wikipedia.org/wiki/List_of_official_languages_by_country_and_territory
 - lang_defacto: A boolean flag indicating whether the `official_languages` entries are de facto rather than formally government-recognized. When `true`, the country has no constitutionally or legally designated official language — the listed language(s) represent the dominant language(s) in practice.
 
 ### Language Data Notes
+
+**Two-letter codes only:** This package only uses ISO 639-1 codes, which are always two letters. Official languages that only have a three-letter code in other parts of ISO 639 are not listed. Known omissions are Northern Sotho/Sepedi (`ZA`), Papiamento (`AW`, `CW`), Tetum (`TL`), Gilbertese (`KI`), Tuvaluan (`TV`), Tokelauan (`TK`), Niuean (`NU`), Palauan (`PW`), Tok Pisin (`PG`), and Comorian (`KM`).
 
 **Montenegro (`ME`):** Montenegrin is not part of the ISO 639 standard — it emerged as a distinct designation following political changes in the region and is not universally recognized as a separate language by the international standards body. Serbian (`sr`) is used as a pragmatic substitute, as it is the closest ISO 639 code for the language most widely spoken in Montenegro.
 

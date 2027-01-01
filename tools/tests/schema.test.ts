@@ -91,6 +91,7 @@ describe("Invalid rows are rejected", () => {
     ["official_languages", ""],
     ["official_languages", "en,fr"],
     ["official_languages", "en;"],
+    ["official_languages", "en;nso"],
     ["lang_defacto", ""],
     ["tld", ".uk"],
     ["tld", "ca"],

@@ -1,4 +1,4 @@
-﻿"ISO Alpha-2","ISO Alpha-3","Country","Demonym (Male)","Demonym (Female)"
+ISO Alpha-2,ISO Alpha-3,Country,Demonym (Male),Demonym (Female)
 AF,AFG,Afghanistan,Afghan,Afghan
 AL,ALB,Albania,Albanian,Albanian
 DZ,DZA,Algeria,Algerian,Algerian
@@ -194,3 +194,58 @@ VN,VNM,Vietnam,Vietnamese,Vietnamese
 YE,YEM,Yemen,Yemeni,Yemeni
 ZM,ZMB,Zambia,Zambian,Zambian
 ZW,ZWE,Zimbabwe,Zimbabwean,Zimbabwean
+AX,ALA,Åland Islands,Ålander,Ålander
+AS,ASM,American Samoa,American Samoan,American Samoan
+AI,AIA,Anguilla,Anguillan,Anguillan
+AQ,ATA,Antarctica,Antarctican,Antarctican
+AW,ABW,Aruba,Aruban,Aruban
+BM,BMU,Bermuda,Bermudian,Bermudian
+BQ,BES,"Bonaire, Sint Eustatius and Saba",Bonairean,Bonairean
+BV,BVT,Bouvet Island,Bouvet Islander,Bouvet Islander
+IO,IOT,British Indian Ocean Territory,British,British
+KY,CYM,Cayman Islands,Caymanian,Caymanian
+CX,CXR,Christmas Island,Christmas Islander,Christmas Islander
+CC,CCK,Cocos (Keeling) Islands,Cocos Islander,Cocos Islander
+CK,COK,Cook Islands,Cook Islander,Cook Islander
+CW,CUW,Curaçao,Curaçaoan,Curaçaoan
+FK,FLK,Falkland Islands (Malvinas),Falkland Islander,Falkland Islander
+FO,FRO,Faroe Islands,Faroese,Faroese
+GF,GUF,French Guiana,French Guianan,French Guianan
+PF,PYF,French Polynesia,French Polynesian,French Polynesian
+TF,ATF,French Southern Territories,French Southern Territories resident,French Southern Territories resident
+GI,GIB,Gibraltar,Gibraltarian,Gibraltarian
+GL,GRL,Greenland,Greenlander,Greenlander
+GP,GLP,Guadeloupe,Guadeloupean,Guadeloupean
+GU,GUM,Guam,Guamanian,Guamanian
+GG,GGY,Guernsey,Guernseyman,Guernseywoman
+HM,HMD,Heard Island and McDonald Islands,Heard Islander,Heard Islander
+HK,HKG,Hong Kong,Honkonger,Hongkonger
+IM,IMN,Isle of Man,Manxman,Manxwoman
+JE,JEY,Jersey,Jerseyman,Jerseywoman
+MO,MAC,Macao,Macanese,Macanese
+MQ,MTQ,Martinique,Martiniquais,Martiniquaise
+YT,MYT,Mayotte,Mahoran,Mahoran
+MS,MSR,Montserrat,Montserratian,Montserratian
+NC,NCL,New Caledonia,New Caledonian,New Caledonian
+NU,NIU,Niue,Niuean,Niuean
+NF,NFK,Norfolk Island,Norfolk Islander,Norfolk Islander
+MP,MNP,Northern Mariana Islands,Northern Marianan,Northern Marianan
+PS,PSE,"Palestine, State of",Palestinian,Palestinian
+PN,PCN,Pitcairn,Pitcairn Islander,Pitcairn Islander
+PR,PRI,Puerto Rico,Puerto Rican,Puerto Rican
+RE,REU,Réunion,Réunionnais,Réunionnaise
+BL,BLM,Saint Barthélemy,Saint-Barthélemois,Saint-Barthélemoise
+SH,SHN,"Saint Helena, Ascension and Tristan da Cunha",Saint Helenian,Saint Helenian
+MF,MAF,Saint Martin (French part),Saint-Martinois,Saint-Martinoise
+PM,SPM,Saint Pierre and Miquelon,Saint-Pierrais,Saint-Pierraise
+SX,SXM,Sint Maarten (Dutch part),Sint Maartener,Sint Maartener
+GS,SGS,South Georgia and the South Sandwich Islands,South Georgian,South Georgian
+SJ,SJM,Svalbard and Jan Mayen,Svalbardian,Svalbardian
+TW,TWN,"Taiwan, Province of China",Taiwanese,Taiwanese
+TK,TKL,Tokelau,Tokelauan,Tokelauan
+TC,TCA,Turks and Caicos Islands,Turks and Caicos Islander,Turks and Caicos Islander
+UM,UMI,United States Minor Outlying Islands,United States Minor Outlying Islander,United States Minor Outlying Islander
+VG,VGB,Virgin Islands (British),British Virgin Islander,British Virgin Islander
+VI,VIR,Virgin Islands (U.S.),U.S. Virgin Islander,U.S. Virgin Islander
+WF,WLF,Wallis and Futuna,Wallisian / Futunan,Wallisian / Futunan
+EH,ESH,Western Sahara,Sahrawi,Sahrawi

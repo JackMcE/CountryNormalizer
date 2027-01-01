@@ -13,7 +13,7 @@ American Samoa,American Samoa,American Samoa,AS,ASM,16,American Samoan,American 
 Austria,Austria,Austria,AT,AUT,40,Austrian,Austrian,FALSE,de,FALSE,.at,🇦🇹,43,Europe
 Australia,Australia,Australia,AU,AUS,36,Australian,Australian,FALSE,en,TRUE,.au,🇦🇺,61,Oceania
 Aruba,Aruba,Aruba,AW,ABW,533,Aruban,Aruban,FALSE,nl,FALSE,.aw,🇦🇼,297,North America
-Aland Islands,Åland Islands,Åland Islands,AX,ALA,248,Ålander,Ålander,FALSE,sv,FALSE,.ax,🇦🇽,385,Europe
+Aland Islands,Åland Islands,Åland Islands,AX,ALA,248,Ålander,Ålander,FALSE,sv,FALSE,.ax,🇦🇽,358,Europe
 Azerbaijan,Azerbaijan,Azerbaijan,AZ,AZE,31,Azerbaijani,Azerbaijani,FALSE,az,FALSE,.az,🇦🇿,994,Asia
 Bosnia and Herzegovina,Bosnia and Herzegovina,Bosnia and Herzegovina,BA,BIH,70,"Bosnian, Herzegovinian","Bosnian, Herzegovinian",FALSE,bs;hr;sr,TRUE,.ba,🇧🇦,387,Europe
 Barbados,Barbados,Barbados,BB,BRB,52,Barbadian,Barbadian,FALSE,en,FALSE,.bb,🇧🇧,1-246,North America
@@ -38,7 +38,7 @@ Belarus,Belarus,Belarus,BY,BLR,112,Belarusian,Belarusian,FALSE,be;ru,FALSE,.by,�
 Belize,Belize,Belize,BZ,BLZ,84,Belizean,Belizean,FALSE,en,FALSE,.bz,🇧🇿,501,North America
 Canada,Canada,Canada,CA,CAN,124,Canadian,Canadian,FALSE,en;fr,FALSE,.ca,🇨🇦,1,North America
 Cocos (Keeling) Islands,Cocos (Keeling) Islands,Cocos (Keeling) Islands,CC,CCK,166,Cocos Islander,Cocos Islander,FALSE,en,FALSE,.cc,🇨🇨,61,Oceania
-Democratic Republic of the Congo,"Congo, Democratic Republic of the",Democratic Republic of the Congo,CD,COD,180,Congolese,Congolese,FALSE,fr,FALSE,.cd,🇨🇩,243,Africa
+Democratic Republic Congo,"Congo, Democratic Republic of the",Democratic Republic of the Congo,CD,COD,180,Congolese,Congolese,FALSE,fr,FALSE,.cd,🇨🇩,243,Africa
 Central African Republic,Central African Republic,Central African Republic,CF,CAF,140,Central African,Central African,FALSE,fr;sg,FALSE,.cf,🇨🇫,236,Africa
 Congo,Congo,Congo,CG,COG,178,Congolese,Congolese,FALSE,fr,FALSE,.cg,🇨🇬,242,Africa
 Switzerland,Switzerland,Switzerland,CH,CHE,756,Swiss,Swiss,FALSE,fr;de;it;rm,FALSE,.ch,🇨🇭,41,Europe
@@ -64,7 +64,7 @@ Algeria,Algeria,Algeria,DZ,DZA,12,Algerian,Algerian,FALSE,ar,FALSE,.dz,🇩🇿,
 Ecuador,Ecuador,Ecuador,EC,ECU,218,Ecuadorean,Ecuadorean,FALSE,es,FALSE,.ec,🇪🇨,593,South America
 Estonia,Estonia,Estonia,EE,EST,233,Estonian,Estonian,FALSE,et,FALSE,.ee,🇪🇪,372,Europe
 Egypt,Egypt,Egypt,EG,EGY,818,Egyptian,Egyptian,FALSE,ar,FALSE,.eg,🇪🇬,20,Africa
-Western Sahara,Western Sahara,Western Sahara,EH,ESH,732,Sahrawi,Sahrawi,FALSE,ar,TRUE,.eh,🇪🇭,FALSE,Africa
+Western Sahara,Western Sahara,Western Sahara,EH,ESH,732,Sahrawi,Sahrawi,FALSE,ar,TRUE,.eh,🇪🇭,212,Africa
 Eritrea,Eritrea,Eritrea,ER,ERI,232,Eritrean,Eritrean,FALSE,ti,FALSE,.er,🇪🇷,291,Africa
 Spain,Spain,Spain,ES,ESP,724,Spanish,Spanish,FALSE,es,FALSE,.es,🇪🇸,34,Europe
 Ethiopia,Ethiopia,Ethiopia,ET,ETH,231,Ethiopian,Ethiopian,FALSE,aa;am;om;so;ti,FALSE,.et,🇪🇹,251,Africa
@@ -75,7 +75,7 @@ Micronesia,"Micronesia, Federated States of",Federated States of Micronesia,FM,F
 Faroe Islands,Faroe Islands,Faroe Islands,FO,FRO,234,Faroese,Faroese,FALSE,fo;da,FALSE,.fo,🇫🇴,298,Europe
 France,France,France,FR,FRA,250,French,French,FALSE,fr,FALSE,.fr,🇫🇷,33,Europe
 Gabon,Gabon,Gabon,GA,GAB,266,Gabonese,Gabonese,FALSE,fr,FALSE,.ga,🇬🇦,241,Africa
-Uninted Kingdom,United Kingdom of Great Britain and Northern Ireland,United Kingdom of Great Britain and Northern Ireland,GB,GBR,826,British,British,FALSE,en,TRUE,.gb,🇬🇧,44,Europe
+United Kingdom,United Kingdom of Great Britain and Northern Ireland,United Kingdom of Great Britain and Northern Ireland,GB,GBR,826,British,British,FALSE,en,TRUE,.gb,🇬🇧,44,Europe
 Grenada,Grenada,Grenada,GD,GRD,308,Grenadian,Grenadian,FALSE,en,FALSE,.gd,🇬🇩,1-473,North America
 Georgia,Georgia,Georgia,GE,GEO,268,Georgian,Georgian,FALSE,ka,FALSE,.ge,🇬🇪,995,Asia
 French Guiana,French Guiana,French Guiana,GF,GUF,254,French Guianan,French Guianan,FALSE,fr,FALSE,.gf,🇬🇫,594,South America
@@ -93,7 +93,7 @@ Guatemala,Guatemala,Guatemala,GT,GTM,320,Guatemalan,Guatemalan,FALSE,es,FALSE,.g
 Guam,Guam,Guam,GU,GUM,316,Guamanian,Guamanian,FALSE,en;ch,FALSE,.gu,🇬🇺,1-671,Oceania
 Guinea-Bissau,Guinea-Bissau,Guinea-Bissau,GW,GNB,624,Guinea-Bissauan,Guinea-Bissauan,FALSE,pt,FALSE,.gw,🇬🇼,245,Africa
 Guyana,Guyana,Guyana,GY,GUY,328,Guyanese,Guyanese,FALSE,en,FALSE,.gy,🇬🇾,592,South America
-Hong Kong,Hong Kong,Hong Kong,HK,HKG,344,Honkonger,Hongkonger,TRUE,en,FALSE,.hk,🇭🇰,852,Asia
+Hong Kong,Hong Kong,Hong Kong,HK,HKG,344,Hongkonger,Hongkonger,FALSE,en;zh,FALSE,.hk,🇭🇰,852,Asia
 Heard Island and McDonald Islands,Heard Island and McDonald Islands,Heard Island and McDonald Islands,HM,HMD,334,Heard Islander,Heard Islander,FALSE,en,TRUE,.hm,🇭🇲,61,Antarctica
 Honduras,Honduras,Honduras,HN,HND,340,Honduran,Honduran,FALSE,es,FALSE,.hn,🇭🇳,504,North America
 Croatia,Croatia,Croatia,HR,HRV,191,Croatian,Croatian,FALSE,hr,FALSE,.hr,🇭🇷,385,Europe
@@ -106,7 +106,7 @@ Isle of Man,Isle of Man,Isle of Man,IM,IMN,833,Manxman,Manxwoman,TRUE,en;gv,FALS
 India,India,India,IN,IND,356,Indian,Indian,FALSE,hi;en,FALSE,.in,🇮🇳,91,Asia
 British Indian Ocean Territory,British Indian Ocean Territory,British Indian Ocean Territory,IO,IOT,86,British,British,FALSE,en,FALSE,.io,🇮🇴,246,Africa
 Iraq,Iraq,Iraq,IQ,IRQ,368,Iraqi,Iraqi,FALSE,ar;ku,FALSE,.iq,🇮🇶,964,Asia
-Iran,"Iran, Islamic Republic of","Iran, Islamic Republic of",IR,IRN,364,Iranian,Iranian,FALSE,fa,FALSE,.ir,🇮🇷,98,Asia
+Iran,Islamic Republic of Iran,Islamic Republic of Iran,IR,IRN,364,Iranian,Iranian,FALSE,fa,FALSE,.ir,🇮🇷,98,Asia
 Iceland,Iceland,Iceland,IS,ISL,352,Icelander,Icelander,FALSE,is,FALSE,.is,🇮🇸,354,Europe
 Italy,Italy,Italy,IT,ITA,380,Italian,Italian,FALSE,it,FALSE,.it,🇮🇹,39,Europe
 Jersey,Jersey,Jersey,JE,JEY,832,Jerseyman,Jerseywoman,TRUE,en;fr,FALSE,.je,🇯🇪,44,Europe
@@ -146,7 +146,7 @@ North Macedonia,North Macedonia,North Macedonia,MK,MKD,807,Macedonian,Macedonian
 Mali,Mali,Mali,ML,MLI,466,Malian,Malian,FALSE,bm;ff,FALSE,.ml,🇲🇱,223,Africa
 Myanmar,Myanmar,Myanmar,MM,MMR,104,Burmese,Burmese,FALSE,my,FALSE,.mm,🇲🇲,95,Asia
 Mongolia,Mongolia,Mongolia,MN,MNG,496,Mongolian,Mongolian,FALSE,mn,FALSE,.mn,🇲🇳,976,Asia
-Macao,Macao,Macao,MO,MAC,446,Macanese,Macanese,FALSE,pt,FALSE,.mo,🇲🇴,853,Asia
+Macao,Macao,Macao,MO,MAC,446,Macanese,Macanese,FALSE,pt;zh,FALSE,.mo,🇲🇴,853,Asia
 Northern Mariana Islands,Northern Mariana Islands,Northern Mariana Islands,MP,MNP,580,Northern Marianan,Northern Marianan,FALSE,en;ch,FALSE,.mp,🇲🇵,1-670,Oceania
 Martinique,Martinique,Martinique,MQ,MTQ,474,Martiniquais,Martiniquaise,TRUE,fr,FALSE,.mq,🇲🇶,596,North America
 Mauritania,Mauritania,Mauritania,MR,MRT,478,Mauritanian,Mauritanian,FALSE,ar,FALSE,.mr,🇲🇷,222,Africa
@@ -169,7 +169,7 @@ Norway,Norway,Norway,NO,NOR,578,Norwegian,Norwegian,FALSE,no;se,FALSE,.no,🇳�
 Nepal,Nepal,Nepal,NP,NPL,524,Nepalese,Nepalese,FALSE,ne,FALSE,.np,🇳🇵,977,Asia
 Nauru,Nauru,Nauru,NR,NRU,520,Nauruan,Nauruan,FALSE,en;na,FALSE,.nr,🇳🇷,674,Oceania
 Niue,Niue,Niue,NU,NIU,570,Niuean,Niuean,FALSE,en,FALSE,.nu,🇳🇺,683,Oceania
-New Zealand,New Zealand,New Zealand,NZ,NZL,554,New Zealander,New Zealander,FALSE,mi,FALSE,.nz,🇳🇿,64,Oceania
+New Zealand,New Zealand,New Zealand,NZ,NZL,554,New Zealander,New Zealander,FALSE,mi;en,FALSE,.nz,🇳🇿,64,Oceania
 Oman,Oman,Oman,OM,OMN,512,Omani,Omani,FALSE,ar,FALSE,.om,🇴🇲,968,Asia
 Panama,Panama,Panama,PA,PAN,591,Panamanian,Panamanian,FALSE,es,FALSE,.pa,🇵🇦,507,North America
 Peru,Peru,Peru,PE,PER,604,Peruvian,Peruvian,FALSE,es,FALSE,.pe,🇵🇪,51,South America
@@ -179,7 +179,7 @@ Philippines,Philippines,Philippines,PH,PHL,608,Filipino,Filipino,FALSE,tl;en,FAL
 Pakistan,Pakistan,Pakistan,PK,PAK,586,Pakistani,Pakistani,FALSE,ur;en,FALSE,.pk,🇵🇰,92,Asia
 Poland,Poland,Poland,PL,POL,616,Polish,Polish,FALSE,pl,FALSE,.pl,🇵🇱,48,Europe
 Saint Pierre and Miquelon,Saint Pierre and Miquelon,Saint Pierre and Miquelon,PM,SPM,666,Saint-Pierrais,Saint-Pierraise,TRUE,fr,FALSE,.pm,🇵🇲,508,North America
-Pitcairn,Pitcairn,Pitcairn,PN,PCN,612,Pitcairn Islander,Pitcairn Islander,FALSE,en,FALSE,.pn,🇵🇳,870,Oceania
+Pitcairn,Pitcairn,Pitcairn,PN,PCN,612,Pitcairn Islander,Pitcairn Islander,FALSE,en,FALSE,.pn,🇵🇳,64,Oceania
 Puerto Rico,Puerto Rico,Puerto Rico,PR,PRI,630,Puerto Rican,Puerto Rican,FALSE,es;en,FALSE,.pr,🇵🇷,"1-787,1-939",North America
 Palestine,"Palestine, State of",State of Palestine,PS,PSE,275,Palestinian,Palestinian,FALSE,ar,FALSE,.ps,🇵🇸,"970,972",Asia
 Portugal,Portugal,Portugal,PT,PRT,620,Portuguese,Portuguese,FALSE,pt,FALSE,.pt,🇵🇹,351,Europe
@@ -199,7 +199,7 @@ Sweden,Sweden,Sweden,SE,SWE,752,Swedish,Swedish,FALSE,sv,FALSE,.se,🇸🇪,46,E
 Singapore,Singapore,Singapore,SG,SGP,702,Singaporean,Singaporean,FALSE,en;ms;zh;ta,FALSE,.sg,🇸🇬,65,Asia
 "Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha","Saint Helena, Ascension and Tristan da Cunha",SH,SHN,654,Saint Helenian,Saint Helenian,FALSE,en,FALSE,.sh,🇸🇭,290,Africa
 Slovenia,Slovenia,Slovenia,SI,SVN,705,Slovene,Slovene,FALSE,sl,FALSE,.si,🇸🇮,386,Europe
-Svalbard and Jan Mayen,Svalbard and Jan Mayen,Svalbard and Jan Mayen,SJ,SJM,744,Svalbardian,Svalbardian,FALSE,no,FALSE,.sj,🇸🇯,47,Antarctica
+Svalbard and Jan Mayen,Svalbard and Jan Mayen,Svalbard and Jan Mayen,SJ,SJM,744,Svalbardian,Svalbardian,FALSE,no,FALSE,.sj,🇸🇯,47,Europe
 Slovakia,Slovakia,Slovakia,SK,SVK,703,Slovak,Slovak,FALSE,sk,FALSE,.sk,🇸🇰,421,Europe
 Sierra Leone,Sierra Leone,Sierra Leone,SL,SLE,694,Sierra Leonean,Sierra Leonean,FALSE,en,FALSE,.sl,🇸🇱,232,Africa
 San Marino,San Marino,San Marino,SM,SMR,674,Sammarinese,Sammarinese,FALSE,it,FALSE,.sm,🇸🇲,378,Europe
@@ -237,7 +237,7 @@ Uzbekistan,Uzbekistan,Uzbekistan,UZ,UZB,860,Uzbekistani,Uzbekistani,FALSE,uz,FAL
 Vatican City,Holy See,Holy See,VA,VAT,336,Vatican,Vatican,FALSE,it;la,FALSE,.va,🇻🇦,39,Europe
 Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,Saint Vincent and the Grenadines,VC,VCT,670,Saint Vincentian,Saint Vincentian,FALSE,en,FALSE,.vc,🇻🇨,1-784,North America
 Venezuela,"Venezuela, Bolivarian Republic of",Bolivarian Republic of Venezuela,VE,VEN,862,Venezuelan,Venezuelan,FALSE,es,FALSE,.ve,🇻🇪,58,South America
-British Virgin Islands,Virgin Islands (British),Virgin Islands (British),VG,VGB,92,British Virgin Islander,British Virgin Islander,FALSE,en,FALSE,.vg,🇻🇬,284,North America
+British Virgin Islands,Virgin Islands (British),Virgin Islands (British),VG,VGB,92,British Virgin Islander,British Virgin Islander,FALSE,en,FALSE,.vg,🇻🇬,1-284,North America
 U.S. Virgin Islands,Virgin Islands (U.S.),Virgin Islands (U.S.),VI,VIR,850,U.S. Virgin Islander,U.S. Virgin Islander,FALSE,en,FALSE,.vi,🇻🇮,1-340,North America
 Viet Nam,Viet Nam,Viet Nam,VN,VNM,704,Vietnamese,Vietnamese,FALSE,vi,FALSE,.vn,🇻🇳,84,Asia
 Vanuatu,Vanuatu,Vanuatu,VU,VUT,548,Ni-Vanuatu,Ni-Vanuatu,FALSE,en;fr;bi,FALSE,.vu,🇻🇺,678,Oceania
@@ -245,6 +245,6 @@ Wallis and Futuna,Wallis and Futuna,Wallis and Futuna,WF,WLF,876,Wallisian / Fut
 Samoa,Samoa,Samoa,WS,WSM,882,Samoan,Samoan,FALSE,en;sm,FALSE,.ws,🇼🇸,685,Oceania
 Yemen,Yemen,Yemen,YE,YEM,887,Yemeni,Yemeni,FALSE,ar,FALSE,.ye,🇾🇪,967,Asia
 Mayotte,Mayotte,Mayotte,YT,MYT,175,Mahoran,Mahoran,FALSE,fr,FALSE,.yt,🇾🇹,262,Africa
-South Africa,South Africa,South Africa,ZA,ZAF,710,South African,South African,FALSE,af;en;nr;st;ss;ts;tn;ve;xh;zu;nd,FALSE,.za,🇿🇦,27,Africa
+South Africa,South Africa,South Africa,ZA,ZAF,710,South African,South African,FALSE,af;en;nr;st;ss;ts;tn;ve;xh;zu,FALSE,.za,🇿🇦,27,Africa
 Zambia,Zambia,Zambia,ZM,ZMB,894,Zambian,Zambian,FALSE,en,FALSE,.zm,🇿🇲,260,Africa
 Zimbabwe,Zimbabwe,Zimbabwe,ZW,ZWE,716,Zimbabwean,Zimbabwean,FALSE,ny;en;sn;nd;st;tn;ts;ve;xh,FALSE,.zw,🇿🇼,263,Africa
