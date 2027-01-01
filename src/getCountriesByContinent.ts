@@ -2,10 +2,22 @@ import type {
   CountriesByContinent,
   ContinentNames,
   ContinentTrimmedFields,
-} from "../types/core";
-import ContinentData from "../data/countriesByContinent.json";
+} from "../types/core.js";
+import {
+  decodeTrimmedFields,
+  readContinents,
+} from "./utils/decodeCountries.js";
 
-const continentCountryPairs = ContinentData as CountriesByContinent;
+let countriesByContinent: CountriesByContinent | undefined;
+
+/** Groups countries under the same keys as the ContinentNames enum, so "North America" becomes "north_america". */
+const groupByContinent = (): CountriesByContinent => {
+  const continentAt = readContinents();
+
+  return Object.groupBy(decodeTrimmedFields(), (_, row) =>
+    continentAt(row).toLowerCase().replace(" ", "_"),
+  ) as CountriesByContinent;
+};
 
 /**
  * Returns a trimmed set of country data for every country on the specified continent.
@@ -23,4 +35,8 @@ const continentCountryPairs = ContinentData as CountriesByContinent;
  */
 export const getCountriesByContinent = (
   searchContinent: ContinentNames,
-): ContinentTrimmedFields[] => continentCountryPairs[searchContinent];
+): ContinentTrimmedFields[] => {
+  countriesByContinent ??= groupByContinent();
+
+  return countriesByContinent[searchContinent];
+};

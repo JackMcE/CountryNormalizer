@@ -1,11 +1,8 @@
 import { hasMatchingCallingCode } from "../utils/callingCodesValidator";
-import type { ContactCountryFields } from "../../types/core";
-import allContactFieldsData from "../../data/contactFields.json";
+import { keyBy } from "lodash";
+import allCountriesData from "../../data/complete.json";
 
-const allContactFields = allContactFieldsData as Record<
-  string,
-  ContactCountryFields
->;
+const allContactFields = keyBy(allCountriesData, "alpha_2");
 
 describe("valid calling code lookups", () => {
   test("String number input is valid test against US", () => {

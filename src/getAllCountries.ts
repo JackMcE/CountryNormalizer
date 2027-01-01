@@ -1,7 +1,5 @@
-import completeCountryData from "../data/complete.json";
-import type { AllCountryFields } from "../types/core";
-
-const allCountries = completeCountryData as AllCountryFields[];
+import type { AllCountryFields } from "../types/core.js";
+import { loadAllCountries } from "./utils/decodeCountries.js";
 
 /**
  * Dumps all countries and their data fields to a massive array of objects.
@@ -10,5 +8,5 @@ const allCountries = completeCountryData as AllCountryFields[];
  * @returns {AllCountryFields[]}
  */
 export const getAllCountries = (): AllCountryFields[] => {
-  return allCountries;
+  return loadAllCountries();
 };

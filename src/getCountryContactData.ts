@@ -1,7 +1,18 @@
-import contactFieldsData from "../data/contactFields.json";
-import type { ContactCountryFields } from "../types/core";
+import type { ContactCountryFields } from "../types/core.js";
+import { decodeAlpha2s, decodeContactFields } from "./utils/decodeCountries.js";
 
-const contactData = contactFieldsData as Record<string, ContactCountryFields>;
+let contactFieldsByAlpha2: Map<string, ContactCountryFields> | undefined;
+
+const indexByAlpha2 = (): Map<string, ContactCountryFields> => {
+  const alpha2s = decodeAlpha2s();
+
+  return new Map(
+    decodeContactFields().map((fields, row) => [
+      alpha2s[row] as string,
+      fields,
+    ]),
+  );
+};
 
 /**
  * Returns the contact fields — calling code(s), flag emoji, and top-level domain — for a country
@@ -28,5 +39,7 @@ export const getContactFieldsByAlpha2 = (
     return null;
   }
 
-  return contactData[inputAlpha2.toUpperCase()] || null;
+  contactFieldsByAlpha2 ??= indexByAlpha2();
+
+  return contactFieldsByAlpha2.get(inputAlpha2.toUpperCase()) ?? null;
 };

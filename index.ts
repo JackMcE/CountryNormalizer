@@ -1,16 +1,16 @@
-import { findCountryByUnique } from "./src/findCountryByUnqiue";
-import { findAllMatchedCountries } from "./src/findAllMatchedCountries";
+import { findCountryByUnique } from "./src/findCountryByUnqiue.js";
+import { findAllMatchedCountries } from "./src/findAllMatchedCountries.js";
 
-import { getContactFieldsByAlpha2 } from "./src/getCountryContactData";
-import { getCountriesByContinent } from "./src/getCountriesByContinent";
-import { getAllCountries } from "./src/getAllCountries";
+import { getContactFieldsByAlpha2 } from "./src/getCountryContactData.js";
+import { getCountriesByContinent } from "./src/getCountriesByContinent.js";
+import { getAllCountries } from "./src/getAllCountries.js";
 
+import { ContinentNames } from "./types/core.js";
 import type {
   AllCountryFields,
   ContactCountryFields,
-  ContinentNames,
   ContinentTrimmedFields,
-} from "./types/core";
+} from "./types/core.js";
 
 export {
   findCountryByUnique,
@@ -18,11 +18,7 @@ export {
   getContactFieldsByAlpha2,
   getCountriesByContinent,
   getAllCountries,
+  ContinentNames,
 };
 
-export type {
-  AllCountryFields,
-  ContactCountryFields,
-  ContinentNames,
-  ContinentTrimmedFields,
-};
+export type { AllCountryFields, ContactCountryFields, ContinentTrimmedFields };
