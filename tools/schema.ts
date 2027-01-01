@@ -58,8 +58,8 @@ const countryRowSchema = z
           z
             .string()
             .regex(
-              /^[a-z]{2,3}$/,
-              "Must be ISO 639 codes separated by semicolons",
+              /^[a-z]{2}$/,
+              "Must be two-letter ISO 639-1 codes separated by semicolons",
             ),
         ),
       ),

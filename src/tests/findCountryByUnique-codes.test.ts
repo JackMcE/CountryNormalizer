@@ -34,7 +34,7 @@ describe("Manually validate full country returns from ISO numbers", () => {
     const lookup = findCountryByUnique(643);
 
     expect(lookup).toMatchObject({
-      common_reference: "Russian Federation",
+      common_reference: "Russia",
       english_clean: "Russian Federation",
       formal_order: "Russian Federation",
       alpha_2: "RU",

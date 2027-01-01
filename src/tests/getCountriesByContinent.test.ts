@@ -3,8 +3,8 @@ import { ContinentNames } from "../../types/core";
 
 /**
  * Validate that all continent inputs return some data.
- * 5 countries are grouped to the anartic regions.
- * So we wants to make sure everything is an array with at least that many countries.
+ * 4 countries are grouped to the Antarctic region, which is the fewest of any continent.
+ * So we want to make sure everything is an array with at least that many countries.
  */
 describe("All continents return data", () => {
   test("North America returns data", () => {
@@ -53,7 +53,7 @@ describe("All continents return data", () => {
     const lookup = getCountriesByContinent(ContinentNames.Antarctica);
 
     expect(Array.isArray(lookup)).toBe(true);
-    expect(lookup.length).toBeGreaterThanOrEqual(5);
+    expect(lookup.length).toBeGreaterThanOrEqual(4);
   });
 });
 
