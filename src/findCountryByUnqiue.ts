@@ -1,8 +1,6 @@
-import allCountriesData from "../data/complete.json";
-import type { AllCountryFields } from "../types/core";
-import { matchesCleanedDomain } from "./utils/domainValidator";
-
-const allCountries = allCountriesData as AllCountryFields[];
+import type { AllCountryFields } from "../types/core.js";
+import { loadAllCountries } from "./utils/decodeCountries.js";
+import { matchesCleanedDomain } from "./utils/domainValidator.js";
 
 /**
  * Searches all guaranteed unique country data fields and returns the single matching country.
@@ -50,6 +48,7 @@ export const findCountryByUnique = (
     return null;
   }
 
+  const allCountries = loadAllCountries();
   const needleAsNumber = Number(needle);
 
   if (!Number.isNaN(needleAsNumber)) {
@@ -73,7 +72,7 @@ export const findCountryByUnique = (
     allCountries.find((c) => c.alpha_3.toLowerCase() === forgedNeedle) ??
     allCountries.find((c) => c.english_clean.toLowerCase() === forgedNeedle) ??
     allCountries.find((c) => c.formal_order.toLowerCase() === forgedNeedle) ??
-    allCountries.find((c) => matchesCleanedDomain(forgedNeedle, c.tld)) ??
+    allCountries.find((c) => matchesCleanedDomain(forgedNeedle, c.alpha_2)) ??
     allCountries.find((c) => c.flag_emoji.toLowerCase() === forgedNeedle) ??
     allCountries.find(
       (c) => c.common_reference.toLowerCase() === forgedNeedle,

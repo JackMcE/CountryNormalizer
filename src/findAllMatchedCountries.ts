@@ -1,10 +1,8 @@
-import allCountriesData from "../data/complete.json";
-import type { AllCountryFields } from "../types/core";
-import { hasMatchingCallingCode } from "./utils/callingCodesValidator";
-import { matchesCleanedDomain } from "./utils/domainValidator";
-import { hasMatchingLanguage } from "./utils/languageValidator";
-
-const allCountries = allCountriesData as AllCountryFields[];
+import type { AllCountryFields } from "../types/core.js";
+import { hasMatchingCallingCode } from "./utils/callingCodesValidator.js";
+import { loadAllCountries } from "./utils/decodeCountries.js";
+import { matchesCleanedDomain } from "./utils/domainValidator.js";
+import { hasMatchingLanguage } from "./utils/languageValidator.js";
 
 /**
  * Searches all country data fields — including non-unique fields — and returns every
@@ -14,7 +12,7 @@ const allCountries = allCountriesData as AllCountryFields[];
  * - `calling_code` — phone calling codes (e.g. `"+1"`, `"44"`)
  * - `continent` — continent name (e.g. `"Asia"`)
  * - `demonym_male` / `demonym_female` — demonyms (e.g. `"Canadian"`)
- * - `tld` — top-level domain (e.g. `".uk"`)
+ * - `tld` — top-level domain (e.g. `".ca"`)
  *
  * All unique fields (`alpha_2`, `alpha_3`, `english_clean`, `formal_order`,
  * `common_reference`, `flag_emoji`, `num_code`) are searched as well.
@@ -37,7 +35,7 @@ export const findAllMatchedCountries = (
   const forgedNeedle =
     typeof needle === "string" ? needle.toLowerCase().trim() : "";
 
-  for (const country of allCountries) {
+  for (const country of loadAllCountries()) {
     const {
       common_reference,
       english_clean,
@@ -47,7 +45,6 @@ export const findAllMatchedCountries = (
       num_code,
       demonym_male,
       demonym_female,
-      tld,
       flag_emoji,
       calling_code,
       continent,
@@ -121,7 +118,7 @@ export const findAllMatchedCountries = (
     }
 
     // Check if the input string meets the format and matches any TLDs or not.
-    if (matchesCleanedDomain(forgedNeedle, tld)) {
+    if (matchesCleanedDomain(forgedNeedle, alpha_2)) {
       matchedCountries.push(country);
 
       continue;

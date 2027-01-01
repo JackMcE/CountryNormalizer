@@ -18,6 +18,10 @@ npm install countrynormalizer
 bun add countrynormalizer
 ```
 
+Works in Node 22+, Bun, and any browser or runtime that supports ECMAScript 2024. There are no dependencies.
+
+See [CHANGES.md](https://github.com/JackMcE/CountryNormalizer/blob/main/CHANGES.md) for what changed in each version.
+
 Developers routinely need to mix and match pieces of country data across an application.
 
 Some common examples are:
@@ -266,6 +270,19 @@ This is a massive array of objects for every country on Earth contained in the I
 
 This may be helpful for understanding the data shapes, visualizing all the data, or shaping information in ways the package functions/APIs do not support natively.
 
+## Bundle Size:
+
+The whole package is about 16 kB (8 kB gzipped). It is tree-shakable, so if you use a bundler you only ship the data for the functions you import:
+
+| Import                     | Minified | Gzipped |
+| -------------------------- | -------- | ------- |
+| `getContactFieldsByAlpha2` | 3.7 kB   | 2.2 kB  |
+| `getCountriesByContinent`  | 7.4 kB   | 4.3 kB  |
+| `getAllCountries`          | 13.7 kB  | 6.9 kB  |
+| `findCountryByUnique`      | 14.6 kB  | 7.2 kB  |
+| `findAllMatchedCountries`  | 14.8 kB  | 7.2 kB  |
+| Everything                 | 16.3 kB  | 7.8 kB  |
+
 ## Data Sources:
 
 This data is compiled from a wide array of sources. To give transparency to this I want to document the primary source or reason for each field.
@@ -279,7 +296,7 @@ This data is compiled from a wide array of sources. To give transparency to this
 - demonym_male: ChatGTP deep research compiled CSV dataset asking it to align ISO Alpha 3 codes to demonym by country for both male and female.
 - demonym_female: ChatGTP deep research compiled CSV dataset asking it to align ISO Alpha 3 codes to demonym by country for both male and female.
 - gendered_demonym: Manual alignment in Google Sheet by me comparing `demonym_male` and `demonym_male` for string differences and setting a boolean.
-- tld: Taken from Wikipedia ISO 3166 master table: https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes
+- tld: Taken from Wikipedia ISO 3166 master table: https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes. Every value is a period followed by the lowercase `alpha_2`, so the package computes it instead of storing it. Note that this is the ISO-aligned domain, so the United Kingdom is `.gb` and not the `.uk` domain it uses in practice.
 - flag_emoji: Used table available on Flagepedia and then cleaned up the data for easy usage in CSVs and JSON objects: https://flagpedia.net/emoji
 - calling_code: ChatGPT compiled deep research task. Instructed to rely primarily on these data sources to make data easily worked with in a CSV and as JSON objects.
 - - https://en.wikipedia.org/wiki/Trunk_prefix
@@ -310,5 +327,5 @@ Over the next few weeks (hopefully) I plan to build out the following...
 - Clean up some of the `common_reference` values. A lot of these are executive decisions I quickly made and could be better researched or refined.
 - ~~Provide better documentation on the data sources for each of these fields to help assure people of data validity and no collisions of unique data points.~~
 - Flesh out more complete unit testing. I have a few running right now checking ISO number values but all data values should be validated.
-- Add size optimized lookups for common operations. Currently the `complete.json` object used for country data is rather large and bloats this library. I want to make smaller, tree-shakable functions to handle only certain data queries on the fly.
+- ~~Add size optimized lookups for common operations. Currently the `complete.json` object used for country data is rather large and bloats this library. I want to make smaller, tree-shakable functions to handle only certain data queries on the fly.~~
 - Set up a small website to visualize all this data in an accessible table for using alongside this library. Right now a lot of it is just compiled in a haphazard Google Doc where I did my initial organizing before translating a CSV into a JSON file.
